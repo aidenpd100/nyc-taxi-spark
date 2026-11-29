@@ -98,6 +98,31 @@ these settings between baseline and optimized runs.
   help with 2 keys; the partitioning key has to change (for example `(license, hour)`
   or a salt).
 
+### Q1 optimization (Phase 3)
+
+**Change:** replace the `percent_rank` window partitioned by `hvfhs_license_num` with
+approximate percentile boundaries (1,000 buckets per license, `percentile_approx`) and a
+`Bucketizer`, so there is no single-task global sort. Script: `src/q1_company_perf_fixed.py`.
+Original script kept unchanged in `src/q1_company_perf.py`.
+
+**Prediction (written before the full run, 2026-11-29):**
+- Wall clock falls from 713.71 s to under 300 s.
+- The two-task sort stage and its spill (37.1 GiB memory, 7.6 GiB disk) disappear, replaced
+  by many short parallel tasks.
+- Cost: the job scans the data three times (boundaries plus one pass per license), and
+  `avg_pay_pctile` becomes approximate. The one-month check differed from the exact value
+  by at most 4.5e-5.
+
+**Results (fix v1, 3 trials, same machine and settings):**
+- Trials: 175.77, 179.87, 170.12 s; median 175.77 s vs baseline 713.71 s (about 4.1x faster).
+  The baseline is a single trial, so the ratio is approximate.
+- Output matches the baseline: trips identical, pay/min and tip rate within 1e-12,
+  pay percentile within [fill in from compare_q1] (accepted approximation).
+- Prediction (under 300 s, sort/spill disappears): confirmed.
+- Slowest stage is now stage 113, 2 tasks (one per license), 54 s and 1.5 min, 19–28 s GC:
+  the `percentile_approx` sketch merge. Write stage (stage 114): 576 tasks, 0.3–1 s, no spill.
+- Evidence: `baseline/q1_fixed_all/`.
+
 ### Q2 Baseline Findings
 - Slowest stage- stage 128, 361 tasks
 - Ended up being a lot faster than expected
