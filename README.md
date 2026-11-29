@@ -123,6 +123,23 @@ Original script kept unchanged in `src/q1_company_perf.py`.
   the `percentile_approx` sketch merge. Write stage (stage 114): 576 tasks, 0.3–1 s, no spill.
 - Evidence: `baseline/q1_fixed_all/`.
 
+**Fix v2 (prediction, written before the run):** lower `percentile_approx` accuracy from
+100000 to 10000 (rank error about 1e-4, still within tolerance). The stage-113 merge
+reads 288 sketches of about 1.1 MiB each per license; 10x smaller sketches should cut it
+from about 1.5 min to under 20 s and GC from 19-28 s to a few seconds. Expected trial time:
+80-100 s (from 175.77 s). Output should still match the baseline (pctile diff at most about 1e-4).
+
+**Results (fix v2, accuracy 10000, 3 trials, same machine and settings):**
+- Trials: 83.01, 82.59, 81.01 s; median 82.59 s vs 175.77 s for v1 and 713.71 s for the
+  baseline (about 8.6x faster than baseline; the baseline is a single trial).
+- Output matches the baseline: trips identical, pay/min within 1.8e-12, tip rate within 4e-14,
+  pay percentile within 3.9e-5 (v1: 1.9e-5).
+- Prediction (merge stage under 20 s, trial 80-100 s): confirmed. Merge job about 18 s,
+  down from 1.5-1.7 min in v1.
+- The slowest stage is now the write stage (576 tasks, about 36 s, no spill), which is
+  balanced work rather than a straggler.
+- Evidence: `baseline/q1_fixed2_all/`.
+
 ### Q2 Baseline Findings
 - Slowest stage- stage 128, 361 tasks
 - Ended up being a lot faster than expected
