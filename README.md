@@ -38,7 +38,7 @@ partitions can receive data, whatever the partition count. See `explore/license_
   2023-12; Q2 filters to the study window (2024-01-01 to 2025-12-31).
 - Timestamps are `timestamp_ntz` (local New York time, no zone conversion).
 - Zone lookup: `taxi_zone_lookup.csv` from the TLC trip record page.
-- Weather: [source, station/grid point, date range, timezone handling] (Seth).
+- Weather: Meteostat; Jan 1, 2024- Dec 31, 2025; Ref point: Central Park 
 
 ## Environment
 
@@ -84,6 +84,15 @@ Timing convention: headline is the median of same-process trials (trials after t
 share a warm JVM and file cache); a cold first run is noted where available. Use the same
 convention for optimized runs.
 
+
+## Baselines (Seth's Computer)
+| Query | Scope | Time | Trials | Plan | UI screenshot | Notes |
+| Q1 |HVFHV, 24 months, 483,057,328 rows after filters |1397.19s (22 mins)  |1 |`baseline/q1_all/plan` |N/A (see above)| see below |
+| Q2 |22 months,  80,892,744 rows | 81.29s|1 |`baseline/q2_feb_dec_yoy/plan.txt` |`baseline/q2_feb_dec_yoy/ui_slow_stage.png` | see below|
+| Q3 |24 months,  89,892,263 rows|50.68s | 1|`baseline/q3_all_24mo/plan.txt` |`baseline/q3_all_24mo/ui_slow_task.png` |see below |
+
+
+
 ### Q1 baseline findings
 
 - Slowest stage: stage 50, **2 tasks** (one per license).
@@ -122,6 +131,18 @@ convention for optimized runs.
   seasonality. Findings are "associated with", not causal.
 - Limits: the screenshot is from the first cold run; `trials=3` was added to the script
   afterward (same query logic).
+  
+### Q2b findings (Seth's difference-in-differences version, yellow only)
+- Slowest stage- stage 128, 361 tasks
+- Ended up being a lot faster than expected
+- most of slowdown is likely from reading/scanning every file multiple time (when looking at other sparkUI jobs, each of the slowest tasks due to that)
+- can produce speedup from scaning less, more intellegent window paritioning, and improving skew on the max duration tasks, and improving the amound of paralleization (if we can make it so that there is less, there will be less overhead for the small tasks)
+
+### Q3 Baseline findings 
+- Slowest stage- stage ?, 361 tasks
+- once again, ended up being a lot faster than expected
+- slowdown from windowing, scanning and MSJ
+- speedup can come from allowing spark to optimize, using BHJ, and not scanning multiple times
 
 ## Division of work
 
@@ -131,6 +152,4 @@ convention for optimized runs.
 
 ## Log of changes to the baseline
 
-- 2026-11-15: Q2 v0 replaced by v1 (date window, ratio-of-sums mph, mph cap). Old run kept
-  in `baseline/q2_all_v0/` (39.78 s).
-- 2026-11-15: Q2 harness changed to `trials=3` after the first cold run (42.29 s).
+None so far. 
