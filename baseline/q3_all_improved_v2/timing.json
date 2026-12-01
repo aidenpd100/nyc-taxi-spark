@@ -1,0 +1,9 @@
+{
+  "query": "q3_all_improved_v2",
+  "trials_s": [
+    66.66,
+    56.23,
+    53.43
+  ],
+  "median_s": 56.23
+}

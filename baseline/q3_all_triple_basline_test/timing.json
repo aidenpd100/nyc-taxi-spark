@@ -1,9 +1,9 @@
 {
   "query": "q3_all_triple_basline_test",
   "trials_s": [
-    54.19,
-    53.03,
-    53.47
+    66.89,
+    58.02,
+    56.07
   ],
-  "median_s": 53.47
+  "median_s": 58.02
 }

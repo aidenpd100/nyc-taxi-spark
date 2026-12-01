@@ -4,20 +4,12 @@ from pyspark.sql import functions as F, Window
 from common import *
 
 MONTHS = sys.argv[1:] or None
-TAG = "q3_" + (f"{len(MONTHS)}mo" if MONTHS else "all") + "_improved"
+TAG = "q3_" + (f"{len(MONTHS)}mo" if MONTHS else "all") + "_improved_v2"
 WEATHER = "data/weather/central_park_daily.parquet"
 
 spark = get_spark(TAG)
 
-# Spark configuration
-# spark.conf.set("spark.sql.autoBroadcastJoinThreshold", -1)
-# spark.conf.set("spark.sql.adaptive.autoBroadcastJoinThreshold", -1)
-# spark.conf.set("spark.sql.join.preferSortMergeJoin", "true")
 
-# Shuffle partition optimization
-# spark.conf.set("spark.sql.shuffle.partitions", "128")
-# spark.conf.set("spark.sql.adaptive.enabled", "true")
-# spark.conf.set("spark.sql.adaptive.coalescePartitions.enabled", "true")
 
 
 def prep_yellow():
@@ -40,6 +32,7 @@ def prep_fhvhv():
         "PULocationID",
         "DOLocationID",
     )
+
 
 
 def prep_weather():
@@ -72,16 +65,21 @@ def prep_weather():
         )
     )
 
-    weather_window = Window.orderBy("month")
+    previous_monthly = monthly.select(
+        F.add_months("month", 1).cast("timestamp").alias("month"),
+        F.col("monthly_precip_mm").alias(
+            "previous_monthly_precip_mm"
+        ),
+        F.col("monthly_max_snow_depth_cm").alias(
+            "previous_monthly_max_snow_depth_cm"
+        ),
+    )
 
     return (
-        monthly.withColumn(
-            "previous_monthly_precip_mm",
-            F.lag("monthly_precip_mm").over(weather_window),
-        )
-        .withColumn(
-            "previous_monthly_max_snow_depth_cm",
-            F.lag("monthly_max_snow_depth_cm").over(weather_window),
+        monthly.join(
+            F.broadcast(previous_monthly),
+            "month",
+            "left",
         )
         .withColumn(
             "precip_change_mm",
@@ -94,6 +92,7 @@ def prep_weather():
             - F.col("previous_monthly_max_snow_depth_cm"),
         )
     )
+
 
 
 def build():
