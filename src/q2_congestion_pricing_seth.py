@@ -257,4 +257,4 @@ def run():
     )
 
 
-run_baseline(TAG, run, build_summary)
+run_baseline(TAG, run, build_summary, hold_s = 300, trial = 3)

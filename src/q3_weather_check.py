@@ -4,7 +4,7 @@ from pyspark.sql import functions as F, Window
 from common import *
 
 MONTHS = sys.argv[1:] or None
-TAG = "q3_" + (f"{len(MONTHS)}mo" if MONTHS else "all")
+TAG = "q3_" + (f"{len(MONTHS)}mo" if MONTHS else "all") + "_triple_basline_test"
 WEATHER = "data/weather/central_park_daily.parquet"
 
 spark = get_spark(TAG)
@@ -195,4 +195,4 @@ def run():
     build().write.mode("overwrite").parquet(f"{OUT}/{TAG}")
 
 
-run_baseline(TAG, run, build, hold_s=600, trials=1)
+run_baseline(TAG, run, build, hold_s=600, trials=3)

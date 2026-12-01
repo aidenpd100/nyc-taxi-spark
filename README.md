@@ -49,6 +49,19 @@ partitions can receive data, whatever the partition count. See `explore/license_
 | `spark.driver.memory` | 16g |
 | Other Spark settings | defaults (AQE on, 200 shuffle partitions) |
 
+
+## Environment (Seth)
+ Item | Value |
+|---|---|
+| OS | Windows 11 - WSL2 |
+| CPU / RAM | 8 cores / 24 GB allocated |
+| Python | 3.15.2 (conda) |
+| Spark | PySpark 3.5.3, `local[*]` |
+| Hadoop native | winutils 3.3.x |
+| Java |  21.0.13.0.3 |
+| `spark.driver.memory` | 16g |
+| Other Spark settings | defaults (AQE on, 200 shuffle partitions) |
+
 All baseline and optimized runs happen on this machine in this venv. Do not change
 these settings between baseline and optimized runs.
 
