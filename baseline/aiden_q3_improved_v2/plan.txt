@@ -1,0 +1,1054 @@
+== Physical Plan ==
+AdaptiveSparkPlan (176)
++- Project (175)
+   +- BroadcastHashJoin LeftOuter BuildRight (174)
+      :- Project (157)
+      :  +- Window (156)
+      :     +- Sort (155)
+      :        +- Exchange (154)
+      :           +- Project (153)
+      :              +- Project (152)
+      :                 +- Window (151)
+      :                    +- Sort (150)
+      :                       +- Exchange (149)
+      :                          +- HashAggregate (148)
+      :                             +- Exchange (147)
+      :                                +- HashAggregate (146)
+      :                                   +- Union (145)
+      :                                      :- Project (3)
+      :                                      :  +- Filter (2)
+      :                                      :     +- Scan parquet  (1)
+      :                                      :- Project (6)
+      :                                      :  +- Filter (5)
+      :                                      :     +- Scan parquet  (4)
+      :                                      :- Project (9)
+      :                                      :  +- Filter (8)
+      :                                      :     +- Scan parquet  (7)
+      :                                      :- Project (12)
+      :                                      :  +- Filter (11)
+      :                                      :     +- Scan parquet  (10)
+      :                                      :- Project (15)
+      :                                      :  +- Filter (14)
+      :                                      :     +- Scan parquet  (13)
+      :                                      :- Project (18)
+      :                                      :  +- Filter (17)
+      :                                      :     +- Scan parquet  (16)
+      :                                      :- Project (21)
+      :                                      :  +- Filter (20)
+      :                                      :     +- Scan parquet  (19)
+      :                                      :- Project (24)
+      :                                      :  +- Filter (23)
+      :                                      :     +- Scan parquet  (22)
+      :                                      :- Project (27)
+      :                                      :  +- Filter (26)
+      :                                      :     +- Scan parquet  (25)
+      :                                      :- Project (30)
+      :                                      :  +- Filter (29)
+      :                                      :     +- Scan parquet  (28)
+      :                                      :- Project (33)
+      :                                      :  +- Filter (32)
+      :                                      :     +- Scan parquet  (31)
+      :                                      :- Project (36)
+      :                                      :  +- Filter (35)
+      :                                      :     +- Scan parquet  (34)
+      :                                      :- Project (39)
+      :                                      :  +- Filter (38)
+      :                                      :     +- Scan parquet  (37)
+      :                                      :- Project (42)
+      :                                      :  +- Filter (41)
+      :                                      :     +- Scan parquet  (40)
+      :                                      :- Project (45)
+      :                                      :  +- Filter (44)
+      :                                      :     +- Scan parquet  (43)
+      :                                      :- Project (48)
+      :                                      :  +- Filter (47)
+      :                                      :     +- Scan parquet  (46)
+      :                                      :- Project (51)
+      :                                      :  +- Filter (50)
+      :                                      :     +- Scan parquet  (49)
+      :                                      :- Project (54)
+      :                                      :  +- Filter (53)
+      :                                      :     +- Scan parquet  (52)
+      :                                      :- Project (57)
+      :                                      :  +- Filter (56)
+      :                                      :     +- Scan parquet  (55)
+      :                                      :- Project (60)
+      :                                      :  +- Filter (59)
+      :                                      :     +- Scan parquet  (58)
+      :                                      :- Project (63)
+      :                                      :  +- Filter (62)
+      :                                      :     +- Scan parquet  (61)
+      :                                      :- Project (66)
+      :                                      :  +- Filter (65)
+      :                                      :     +- Scan parquet  (64)
+      :                                      :- Project (69)
+      :                                      :  +- Filter (68)
+      :                                      :     +- Scan parquet  (67)
+      :                                      :- Project (72)
+      :                                      :  +- Filter (71)
+      :                                      :     +- Scan parquet  (70)
+      :                                      :- Project (75)
+      :                                      :  +- Filter (74)
+      :                                      :     +- Scan parquet  (73)
+      :                                      :- Project (78)
+      :                                      :  +- Filter (77)
+      :                                      :     +- Scan parquet  (76)
+      :                                      :- Project (81)
+      :                                      :  +- Filter (80)
+      :                                      :     +- Scan parquet  (79)
+      :                                      :- Project (84)
+      :                                      :  +- Filter (83)
+      :                                      :     +- Scan parquet  (82)
+      :                                      :- Project (87)
+      :                                      :  +- Filter (86)
+      :                                      :     +- Scan parquet  (85)
+      :                                      :- Project (90)
+      :                                      :  +- Filter (89)
+      :                                      :     +- Scan parquet  (88)
+      :                                      :- Project (93)
+      :                                      :  +- Filter (92)
+      :                                      :     +- Scan parquet  (91)
+      :                                      :- Project (96)
+      :                                      :  +- Filter (95)
+      :                                      :     +- Scan parquet  (94)
+      :                                      :- Project (99)
+      :                                      :  +- Filter (98)
+      :                                      :     +- Scan parquet  (97)
+      :                                      :- Project (102)
+      :                                      :  +- Filter (101)
+      :                                      :     +- Scan parquet  (100)
+      :                                      :- Project (105)
+      :                                      :  +- Filter (104)
+      :                                      :     +- Scan parquet  (103)
+      :                                      :- Project (108)
+      :                                      :  +- Filter (107)
+      :                                      :     +- Scan parquet  (106)
+      :                                      :- Project (111)
+      :                                      :  +- Filter (110)
+      :                                      :     +- Scan parquet  (109)
+      :                                      :- Project (114)
+      :                                      :  +- Filter (113)
+      :                                      :     +- Scan parquet  (112)
+      :                                      :- Project (117)
+      :                                      :  +- Filter (116)
+      :                                      :     +- Scan parquet  (115)
+      :                                      :- Project (120)
+      :                                      :  +- Filter (119)
+      :                                      :     +- Scan parquet  (118)
+      :                                      :- Project (123)
+      :                                      :  +- Filter (122)
+      :                                      :     +- Scan parquet  (121)
+      :                                      :- Project (126)
+      :                                      :  +- Filter (125)
+      :                                      :     +- Scan parquet  (124)
+      :                                      :- Project (129)
+      :                                      :  +- Filter (128)
+      :                                      :     +- Scan parquet  (127)
+      :                                      :- Project (132)
+      :                                      :  +- Filter (131)
+      :                                      :     +- Scan parquet  (130)
+      :                                      :- Project (135)
+      :                                      :  +- Filter (134)
+      :                                      :     +- Scan parquet  (133)
+      :                                      :- Project (138)
+      :                                      :  +- Filter (137)
+      :                                      :     +- Scan parquet  (136)
+      :                                      :- Project (141)
+      :                                      :  +- Filter (140)
+      :                                      :     +- Scan parquet  (139)
+      :                                      +- Project (144)
+      :                                         +- Filter (143)
+      :                                            +- Scan parquet  (142)
+      +- BroadcastExchange (173)
+         +- Project (172)
+            +- BroadcastHashJoin LeftOuter BuildRight (171)
+               :- HashAggregate (163)
+               :  +- Exchange (162)
+               :     +- HashAggregate (161)
+               :        +- Project (160)
+               :           +- Filter (159)
+               :              +- Scan parquet  (158)
+               +- BroadcastExchange (170)
+                  +- HashAggregate (169)
+                     +- Exchange (168)
+                        +- HashAggregate (167)
+                           +- Project (166)
+                              +- Filter (165)
+                                 +- Scan parquet  (164)
+
+
+(1) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1, PULocationID#7, DOLocationID#8]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-01.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(2) Filter
+Input [3]: [tpep_pickup_datetime#1, PULocationID#7, DOLocationID#8]
+Condition : ((((isnotnull(tpep_pickup_datetime#1) AND isnotnull(PULocationID#7)) AND isnotnull(DOLocationID#8)) AND (tpep_pickup_datetime#1 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1 < 2026-01-01 00:00:00))
+
+(3) Project
+Output [4]: [yellow AS service#1883, PULocationID#7 AS PULocationID#43, DOLocationID#8 AS DOLocationID#44, date_trunc(month, cast(tpep_pickup_datetime#1 as timestamp), Some(America/New_York)) AS month#3951]
+Input [3]: [tpep_pickup_datetime#1, PULocationID#7, DOLocationID#8]
+
+(4) Scan parquet 
+Output [3]: [tpep_pickup_datetime#66, PULocationID#72, DOLocationID#73]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-02.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(5) Filter
+Input [3]: [tpep_pickup_datetime#66, PULocationID#72, DOLocationID#73]
+Condition : ((((isnotnull(tpep_pickup_datetime#66) AND isnotnull(PULocationID#72)) AND isnotnull(DOLocationID#73)) AND (tpep_pickup_datetime#66 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#66 < 2026-01-01 00:00:00))
+
+(6) Project
+Output [4]: [yellow AS service#4126, PULocationID#72, DOLocationID#73, date_trunc(month, cast(tpep_pickup_datetime#66 as timestamp), Some(America/New_York)) AS month#4218]
+Input [3]: [tpep_pickup_datetime#66, PULocationID#72, DOLocationID#73]
+
+(7) Scan parquet 
+Output [3]: [tpep_pickup_datetime#131, PULocationID#137, DOLocationID#138]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-03.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(8) Filter
+Input [3]: [tpep_pickup_datetime#131, PULocationID#137, DOLocationID#138]
+Condition : ((((isnotnull(tpep_pickup_datetime#131) AND isnotnull(PULocationID#137)) AND isnotnull(DOLocationID#138)) AND (tpep_pickup_datetime#131 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#131 < 2026-01-01 00:00:00))
+
+(9) Project
+Output [4]: [yellow AS service#4128, PULocationID#137, DOLocationID#138, date_trunc(month, cast(tpep_pickup_datetime#131 as timestamp), Some(America/New_York)) AS month#4219]
+Input [3]: [tpep_pickup_datetime#131, PULocationID#137, DOLocationID#138]
+
+(10) Scan parquet 
+Output [3]: [tpep_pickup_datetime#196, PULocationID#202, DOLocationID#203]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-04.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(11) Filter
+Input [3]: [tpep_pickup_datetime#196, PULocationID#202, DOLocationID#203]
+Condition : ((((isnotnull(tpep_pickup_datetime#196) AND isnotnull(PULocationID#202)) AND isnotnull(DOLocationID#203)) AND (tpep_pickup_datetime#196 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#196 < 2026-01-01 00:00:00))
+
+(12) Project
+Output [4]: [yellow AS service#4130, PULocationID#202, DOLocationID#203, date_trunc(month, cast(tpep_pickup_datetime#196 as timestamp), Some(America/New_York)) AS month#4220]
+Input [3]: [tpep_pickup_datetime#196, PULocationID#202, DOLocationID#203]
+
+(13) Scan parquet 
+Output [3]: [tpep_pickup_datetime#261, PULocationID#267, DOLocationID#268]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-05.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(14) Filter
+Input [3]: [tpep_pickup_datetime#261, PULocationID#267, DOLocationID#268]
+Condition : ((((isnotnull(tpep_pickup_datetime#261) AND isnotnull(PULocationID#267)) AND isnotnull(DOLocationID#268)) AND (tpep_pickup_datetime#261 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#261 < 2026-01-01 00:00:00))
+
+(15) Project
+Output [4]: [yellow AS service#4132, PULocationID#267, DOLocationID#268, date_trunc(month, cast(tpep_pickup_datetime#261 as timestamp), Some(America/New_York)) AS month#4221]
+Input [3]: [tpep_pickup_datetime#261, PULocationID#267, DOLocationID#268]
+
+(16) Scan parquet 
+Output [3]: [tpep_pickup_datetime#326, PULocationID#332, DOLocationID#333]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-06.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(17) Filter
+Input [3]: [tpep_pickup_datetime#326, PULocationID#332, DOLocationID#333]
+Condition : ((((isnotnull(tpep_pickup_datetime#326) AND isnotnull(PULocationID#332)) AND isnotnull(DOLocationID#333)) AND (tpep_pickup_datetime#326 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#326 < 2026-01-01 00:00:00))
+
+(18) Project
+Output [4]: [yellow AS service#4134, PULocationID#332, DOLocationID#333, date_trunc(month, cast(tpep_pickup_datetime#326 as timestamp), Some(America/New_York)) AS month#4222]
+Input [3]: [tpep_pickup_datetime#326, PULocationID#332, DOLocationID#333]
+
+(19) Scan parquet 
+Output [3]: [tpep_pickup_datetime#391, PULocationID#397, DOLocationID#398]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-07.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(20) Filter
+Input [3]: [tpep_pickup_datetime#391, PULocationID#397, DOLocationID#398]
+Condition : ((((isnotnull(tpep_pickup_datetime#391) AND isnotnull(PULocationID#397)) AND isnotnull(DOLocationID#398)) AND (tpep_pickup_datetime#391 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#391 < 2026-01-01 00:00:00))
+
+(21) Project
+Output [4]: [yellow AS service#4136, PULocationID#397, DOLocationID#398, date_trunc(month, cast(tpep_pickup_datetime#391 as timestamp), Some(America/New_York)) AS month#4223]
+Input [3]: [tpep_pickup_datetime#391, PULocationID#397, DOLocationID#398]
+
+(22) Scan parquet 
+Output [3]: [tpep_pickup_datetime#456, PULocationID#462, DOLocationID#463]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-08.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(23) Filter
+Input [3]: [tpep_pickup_datetime#456, PULocationID#462, DOLocationID#463]
+Condition : ((((isnotnull(tpep_pickup_datetime#456) AND isnotnull(PULocationID#462)) AND isnotnull(DOLocationID#463)) AND (tpep_pickup_datetime#456 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#456 < 2026-01-01 00:00:00))
+
+(24) Project
+Output [4]: [yellow AS service#4138, PULocationID#462, DOLocationID#463, date_trunc(month, cast(tpep_pickup_datetime#456 as timestamp), Some(America/New_York)) AS month#4224]
+Input [3]: [tpep_pickup_datetime#456, PULocationID#462, DOLocationID#463]
+
+(25) Scan parquet 
+Output [3]: [tpep_pickup_datetime#521, PULocationID#527, DOLocationID#528]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-09.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(26) Filter
+Input [3]: [tpep_pickup_datetime#521, PULocationID#527, DOLocationID#528]
+Condition : ((((isnotnull(tpep_pickup_datetime#521) AND isnotnull(PULocationID#527)) AND isnotnull(DOLocationID#528)) AND (tpep_pickup_datetime#521 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#521 < 2026-01-01 00:00:00))
+
+(27) Project
+Output [4]: [yellow AS service#4140, PULocationID#527, DOLocationID#528, date_trunc(month, cast(tpep_pickup_datetime#521 as timestamp), Some(America/New_York)) AS month#4225]
+Input [3]: [tpep_pickup_datetime#521, PULocationID#527, DOLocationID#528]
+
+(28) Scan parquet 
+Output [3]: [tpep_pickup_datetime#586, PULocationID#592, DOLocationID#593]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-10.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(29) Filter
+Input [3]: [tpep_pickup_datetime#586, PULocationID#592, DOLocationID#593]
+Condition : ((((isnotnull(tpep_pickup_datetime#586) AND isnotnull(PULocationID#592)) AND isnotnull(DOLocationID#593)) AND (tpep_pickup_datetime#586 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#586 < 2026-01-01 00:00:00))
+
+(30) Project
+Output [4]: [yellow AS service#4142, PULocationID#592, DOLocationID#593, date_trunc(month, cast(tpep_pickup_datetime#586 as timestamp), Some(America/New_York)) AS month#4226]
+Input [3]: [tpep_pickup_datetime#586, PULocationID#592, DOLocationID#593]
+
+(31) Scan parquet 
+Output [3]: [tpep_pickup_datetime#651, PULocationID#657, DOLocationID#658]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-11.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(32) Filter
+Input [3]: [tpep_pickup_datetime#651, PULocationID#657, DOLocationID#658]
+Condition : ((((isnotnull(tpep_pickup_datetime#651) AND isnotnull(PULocationID#657)) AND isnotnull(DOLocationID#658)) AND (tpep_pickup_datetime#651 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#651 < 2026-01-01 00:00:00))
+
+(33) Project
+Output [4]: [yellow AS service#4144, PULocationID#657, DOLocationID#658, date_trunc(month, cast(tpep_pickup_datetime#651 as timestamp), Some(America/New_York)) AS month#4227]
+Input [3]: [tpep_pickup_datetime#651, PULocationID#657, DOLocationID#658]
+
+(34) Scan parquet 
+Output [3]: [tpep_pickup_datetime#716, PULocationID#722, DOLocationID#723]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2024-12.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(35) Filter
+Input [3]: [tpep_pickup_datetime#716, PULocationID#722, DOLocationID#723]
+Condition : ((((isnotnull(tpep_pickup_datetime#716) AND isnotnull(PULocationID#722)) AND isnotnull(DOLocationID#723)) AND (tpep_pickup_datetime#716 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#716 < 2026-01-01 00:00:00))
+
+(36) Project
+Output [4]: [yellow AS service#4146, PULocationID#722, DOLocationID#723, date_trunc(month, cast(tpep_pickup_datetime#716 as timestamp), Some(America/New_York)) AS month#4228]
+Input [3]: [tpep_pickup_datetime#716, PULocationID#722, DOLocationID#723]
+
+(37) Scan parquet 
+Output [3]: [tpep_pickup_datetime#781, PULocationID#787, DOLocationID#788]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-01.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(38) Filter
+Input [3]: [tpep_pickup_datetime#781, PULocationID#787, DOLocationID#788]
+Condition : ((((isnotnull(tpep_pickup_datetime#781) AND isnotnull(PULocationID#787)) AND isnotnull(DOLocationID#788)) AND (tpep_pickup_datetime#781 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#781 < 2026-01-01 00:00:00))
+
+(39) Project
+Output [4]: [yellow AS service#4148, PULocationID#787, DOLocationID#788, date_trunc(month, cast(tpep_pickup_datetime#781 as timestamp), Some(America/New_York)) AS month#4229]
+Input [3]: [tpep_pickup_datetime#781, PULocationID#787, DOLocationID#788]
+
+(40) Scan parquet 
+Output [3]: [tpep_pickup_datetime#848, PULocationID#854, DOLocationID#855]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-02.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(41) Filter
+Input [3]: [tpep_pickup_datetime#848, PULocationID#854, DOLocationID#855]
+Condition : ((((isnotnull(tpep_pickup_datetime#848) AND isnotnull(PULocationID#854)) AND isnotnull(DOLocationID#855)) AND (tpep_pickup_datetime#848 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#848 < 2026-01-01 00:00:00))
+
+(42) Project
+Output [4]: [yellow AS service#4150, PULocationID#854, DOLocationID#855, date_trunc(month, cast(tpep_pickup_datetime#848 as timestamp), Some(America/New_York)) AS month#4230]
+Input [3]: [tpep_pickup_datetime#848, PULocationID#854, DOLocationID#855]
+
+(43) Scan parquet 
+Output [3]: [tpep_pickup_datetime#915, PULocationID#921, DOLocationID#922]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-03.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(44) Filter
+Input [3]: [tpep_pickup_datetime#915, PULocationID#921, DOLocationID#922]
+Condition : ((((isnotnull(tpep_pickup_datetime#915) AND isnotnull(PULocationID#921)) AND isnotnull(DOLocationID#922)) AND (tpep_pickup_datetime#915 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#915 < 2026-01-01 00:00:00))
+
+(45) Project
+Output [4]: [yellow AS service#4152, PULocationID#921, DOLocationID#922, date_trunc(month, cast(tpep_pickup_datetime#915 as timestamp), Some(America/New_York)) AS month#4231]
+Input [3]: [tpep_pickup_datetime#915, PULocationID#921, DOLocationID#922]
+
+(46) Scan parquet 
+Output [3]: [tpep_pickup_datetime#982, PULocationID#988, DOLocationID#989]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-04.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(47) Filter
+Input [3]: [tpep_pickup_datetime#982, PULocationID#988, DOLocationID#989]
+Condition : ((((isnotnull(tpep_pickup_datetime#982) AND isnotnull(PULocationID#988)) AND isnotnull(DOLocationID#989)) AND (tpep_pickup_datetime#982 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#982 < 2026-01-01 00:00:00))
+
+(48) Project
+Output [4]: [yellow AS service#4154, PULocationID#988, DOLocationID#989, date_trunc(month, cast(tpep_pickup_datetime#982 as timestamp), Some(America/New_York)) AS month#4232]
+Input [3]: [tpep_pickup_datetime#982, PULocationID#988, DOLocationID#989]
+
+(49) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1049, PULocationID#1055, DOLocationID#1056]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-05.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(50) Filter
+Input [3]: [tpep_pickup_datetime#1049, PULocationID#1055, DOLocationID#1056]
+Condition : ((((isnotnull(tpep_pickup_datetime#1049) AND isnotnull(PULocationID#1055)) AND isnotnull(DOLocationID#1056)) AND (tpep_pickup_datetime#1049 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1049 < 2026-01-01 00:00:00))
+
+(51) Project
+Output [4]: [yellow AS service#4156, PULocationID#1055, DOLocationID#1056, date_trunc(month, cast(tpep_pickup_datetime#1049 as timestamp), Some(America/New_York)) AS month#4233]
+Input [3]: [tpep_pickup_datetime#1049, PULocationID#1055, DOLocationID#1056]
+
+(52) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1116, PULocationID#1122, DOLocationID#1123]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-06.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(53) Filter
+Input [3]: [tpep_pickup_datetime#1116, PULocationID#1122, DOLocationID#1123]
+Condition : ((((isnotnull(tpep_pickup_datetime#1116) AND isnotnull(PULocationID#1122)) AND isnotnull(DOLocationID#1123)) AND (tpep_pickup_datetime#1116 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1116 < 2026-01-01 00:00:00))
+
+(54) Project
+Output [4]: [yellow AS service#4158, PULocationID#1122, DOLocationID#1123, date_trunc(month, cast(tpep_pickup_datetime#1116 as timestamp), Some(America/New_York)) AS month#4234]
+Input [3]: [tpep_pickup_datetime#1116, PULocationID#1122, DOLocationID#1123]
+
+(55) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1183, PULocationID#1189, DOLocationID#1190]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-07.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(56) Filter
+Input [3]: [tpep_pickup_datetime#1183, PULocationID#1189, DOLocationID#1190]
+Condition : ((((isnotnull(tpep_pickup_datetime#1183) AND isnotnull(PULocationID#1189)) AND isnotnull(DOLocationID#1190)) AND (tpep_pickup_datetime#1183 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1183 < 2026-01-01 00:00:00))
+
+(57) Project
+Output [4]: [yellow AS service#4160, PULocationID#1189, DOLocationID#1190, date_trunc(month, cast(tpep_pickup_datetime#1183 as timestamp), Some(America/New_York)) AS month#4235]
+Input [3]: [tpep_pickup_datetime#1183, PULocationID#1189, DOLocationID#1190]
+
+(58) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1250, PULocationID#1256, DOLocationID#1257]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-08.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(59) Filter
+Input [3]: [tpep_pickup_datetime#1250, PULocationID#1256, DOLocationID#1257]
+Condition : ((((isnotnull(tpep_pickup_datetime#1250) AND isnotnull(PULocationID#1256)) AND isnotnull(DOLocationID#1257)) AND (tpep_pickup_datetime#1250 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1250 < 2026-01-01 00:00:00))
+
+(60) Project
+Output [4]: [yellow AS service#4162, PULocationID#1256, DOLocationID#1257, date_trunc(month, cast(tpep_pickup_datetime#1250 as timestamp), Some(America/New_York)) AS month#4236]
+Input [3]: [tpep_pickup_datetime#1250, PULocationID#1256, DOLocationID#1257]
+
+(61) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1317, PULocationID#1323, DOLocationID#1324]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-09.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(62) Filter
+Input [3]: [tpep_pickup_datetime#1317, PULocationID#1323, DOLocationID#1324]
+Condition : ((((isnotnull(tpep_pickup_datetime#1317) AND isnotnull(PULocationID#1323)) AND isnotnull(DOLocationID#1324)) AND (tpep_pickup_datetime#1317 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1317 < 2026-01-01 00:00:00))
+
+(63) Project
+Output [4]: [yellow AS service#4164, PULocationID#1323, DOLocationID#1324, date_trunc(month, cast(tpep_pickup_datetime#1317 as timestamp), Some(America/New_York)) AS month#4237]
+Input [3]: [tpep_pickup_datetime#1317, PULocationID#1323, DOLocationID#1324]
+
+(64) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1384, PULocationID#1390, DOLocationID#1391]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-10.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(65) Filter
+Input [3]: [tpep_pickup_datetime#1384, PULocationID#1390, DOLocationID#1391]
+Condition : ((((isnotnull(tpep_pickup_datetime#1384) AND isnotnull(PULocationID#1390)) AND isnotnull(DOLocationID#1391)) AND (tpep_pickup_datetime#1384 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1384 < 2026-01-01 00:00:00))
+
+(66) Project
+Output [4]: [yellow AS service#4166, PULocationID#1390, DOLocationID#1391, date_trunc(month, cast(tpep_pickup_datetime#1384 as timestamp), Some(America/New_York)) AS month#4238]
+Input [3]: [tpep_pickup_datetime#1384, PULocationID#1390, DOLocationID#1391]
+
+(67) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1451, PULocationID#1457, DOLocationID#1458]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-11.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(68) Filter
+Input [3]: [tpep_pickup_datetime#1451, PULocationID#1457, DOLocationID#1458]
+Condition : ((((isnotnull(tpep_pickup_datetime#1451) AND isnotnull(PULocationID#1457)) AND isnotnull(DOLocationID#1458)) AND (tpep_pickup_datetime#1451 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1451 < 2026-01-01 00:00:00))
+
+(69) Project
+Output [4]: [yellow AS service#4168, PULocationID#1457, DOLocationID#1458, date_trunc(month, cast(tpep_pickup_datetime#1451 as timestamp), Some(America/New_York)) AS month#4239]
+Input [3]: [tpep_pickup_datetime#1451, PULocationID#1457, DOLocationID#1458]
+
+(70) Scan parquet 
+Output [3]: [tpep_pickup_datetime#1518, PULocationID#1524, DOLocationID#1525]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/yellow/yellow_tripdata_2025-12.parquet]
+PushedFilters: [IsNotNull(tpep_pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(tpep_pickup_datetime,2024-01-01T00:00), LessThan(tpep_pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(71) Filter
+Input [3]: [tpep_pickup_datetime#1518, PULocationID#1524, DOLocationID#1525]
+Condition : ((((isnotnull(tpep_pickup_datetime#1518) AND isnotnull(PULocationID#1524)) AND isnotnull(DOLocationID#1525)) AND (tpep_pickup_datetime#1518 >= 2024-01-01 00:00:00)) AND (tpep_pickup_datetime#1518 < 2026-01-01 00:00:00))
+
+(72) Project
+Output [4]: [yellow AS service#4170, PULocationID#1524, DOLocationID#1525, date_trunc(month, cast(tpep_pickup_datetime#1518 as timestamp), Some(America/New_York)) AS month#4240]
+Input [3]: [tpep_pickup_datetime#1518, PULocationID#1524, DOLocationID#1525]
+
+(73) Scan parquet 
+Output [3]: [pickup_datetime#1894, PULocationID#1896, DOLocationID#1897]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-01.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(74) Filter
+Input [3]: [pickup_datetime#1894, PULocationID#1896, DOLocationID#1897]
+Condition : ((((isnotnull(pickup_datetime#1894) AND isnotnull(PULocationID#1896)) AND isnotnull(DOLocationID#1897)) AND (pickup_datetime#1894 >= 2024-01-01 00:00:00)) AND (pickup_datetime#1894 < 2026-01-01 00:00:00))
+
+(75) Project
+Output [4]: [fhvhv AS service#3941, PULocationID#1896, DOLocationID#1897, date_trunc(month, cast(pickup_datetime#1894 as timestamp), Some(America/New_York)) AS month#4241]
+Input [3]: [pickup_datetime#1894, PULocationID#1896, DOLocationID#1897]
+
+(76) Scan parquet 
+Output [3]: [pickup_datetime#1967, PULocationID#1969, DOLocationID#1970]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-02.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(77) Filter
+Input [3]: [pickup_datetime#1967, PULocationID#1969, DOLocationID#1970]
+Condition : ((((isnotnull(pickup_datetime#1967) AND isnotnull(PULocationID#1969)) AND isnotnull(DOLocationID#1970)) AND (pickup_datetime#1967 >= 2024-01-01 00:00:00)) AND (pickup_datetime#1967 < 2026-01-01 00:00:00))
+
+(78) Project
+Output [4]: [fhvhv AS service#4172, PULocationID#1969, DOLocationID#1970, date_trunc(month, cast(pickup_datetime#1967 as timestamp), Some(America/New_York)) AS month#4242]
+Input [3]: [pickup_datetime#1967, PULocationID#1969, DOLocationID#1970]
+
+(79) Scan parquet 
+Output [3]: [pickup_datetime#2040, PULocationID#2042, DOLocationID#2043]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-03.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(80) Filter
+Input [3]: [pickup_datetime#2040, PULocationID#2042, DOLocationID#2043]
+Condition : ((((isnotnull(pickup_datetime#2040) AND isnotnull(PULocationID#2042)) AND isnotnull(DOLocationID#2043)) AND (pickup_datetime#2040 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2040 < 2026-01-01 00:00:00))
+
+(81) Project
+Output [4]: [fhvhv AS service#4174, PULocationID#2042, DOLocationID#2043, date_trunc(month, cast(pickup_datetime#2040 as timestamp), Some(America/New_York)) AS month#4243]
+Input [3]: [pickup_datetime#2040, PULocationID#2042, DOLocationID#2043]
+
+(82) Scan parquet 
+Output [3]: [pickup_datetime#2113, PULocationID#2115, DOLocationID#2116]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-04.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(83) Filter
+Input [3]: [pickup_datetime#2113, PULocationID#2115, DOLocationID#2116]
+Condition : ((((isnotnull(pickup_datetime#2113) AND isnotnull(PULocationID#2115)) AND isnotnull(DOLocationID#2116)) AND (pickup_datetime#2113 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2113 < 2026-01-01 00:00:00))
+
+(84) Project
+Output [4]: [fhvhv AS service#4176, PULocationID#2115, DOLocationID#2116, date_trunc(month, cast(pickup_datetime#2113 as timestamp), Some(America/New_York)) AS month#4244]
+Input [3]: [pickup_datetime#2113, PULocationID#2115, DOLocationID#2116]
+
+(85) Scan parquet 
+Output [3]: [pickup_datetime#2186, PULocationID#2188, DOLocationID#2189]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-05.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(86) Filter
+Input [3]: [pickup_datetime#2186, PULocationID#2188, DOLocationID#2189]
+Condition : ((((isnotnull(pickup_datetime#2186) AND isnotnull(PULocationID#2188)) AND isnotnull(DOLocationID#2189)) AND (pickup_datetime#2186 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2186 < 2026-01-01 00:00:00))
+
+(87) Project
+Output [4]: [fhvhv AS service#4178, PULocationID#2188, DOLocationID#2189, date_trunc(month, cast(pickup_datetime#2186 as timestamp), Some(America/New_York)) AS month#4245]
+Input [3]: [pickup_datetime#2186, PULocationID#2188, DOLocationID#2189]
+
+(88) Scan parquet 
+Output [3]: [pickup_datetime#2259, PULocationID#2261, DOLocationID#2262]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-06.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(89) Filter
+Input [3]: [pickup_datetime#2259, PULocationID#2261, DOLocationID#2262]
+Condition : ((((isnotnull(pickup_datetime#2259) AND isnotnull(PULocationID#2261)) AND isnotnull(DOLocationID#2262)) AND (pickup_datetime#2259 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2259 < 2026-01-01 00:00:00))
+
+(90) Project
+Output [4]: [fhvhv AS service#4180, PULocationID#2261, DOLocationID#2262, date_trunc(month, cast(pickup_datetime#2259 as timestamp), Some(America/New_York)) AS month#4246]
+Input [3]: [pickup_datetime#2259, PULocationID#2261, DOLocationID#2262]
+
+(91) Scan parquet 
+Output [3]: [pickup_datetime#2332, PULocationID#2334, DOLocationID#2335]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-07.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(92) Filter
+Input [3]: [pickup_datetime#2332, PULocationID#2334, DOLocationID#2335]
+Condition : ((((isnotnull(pickup_datetime#2332) AND isnotnull(PULocationID#2334)) AND isnotnull(DOLocationID#2335)) AND (pickup_datetime#2332 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2332 < 2026-01-01 00:00:00))
+
+(93) Project
+Output [4]: [fhvhv AS service#4182, PULocationID#2334, DOLocationID#2335, date_trunc(month, cast(pickup_datetime#2332 as timestamp), Some(America/New_York)) AS month#4247]
+Input [3]: [pickup_datetime#2332, PULocationID#2334, DOLocationID#2335]
+
+(94) Scan parquet 
+Output [3]: [pickup_datetime#2405, PULocationID#2407, DOLocationID#2408]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-08.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(95) Filter
+Input [3]: [pickup_datetime#2405, PULocationID#2407, DOLocationID#2408]
+Condition : ((((isnotnull(pickup_datetime#2405) AND isnotnull(PULocationID#2407)) AND isnotnull(DOLocationID#2408)) AND (pickup_datetime#2405 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2405 < 2026-01-01 00:00:00))
+
+(96) Project
+Output [4]: [fhvhv AS service#4184, PULocationID#2407, DOLocationID#2408, date_trunc(month, cast(pickup_datetime#2405 as timestamp), Some(America/New_York)) AS month#4248]
+Input [3]: [pickup_datetime#2405, PULocationID#2407, DOLocationID#2408]
+
+(97) Scan parquet 
+Output [3]: [pickup_datetime#2478, PULocationID#2480, DOLocationID#2481]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-09.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(98) Filter
+Input [3]: [pickup_datetime#2478, PULocationID#2480, DOLocationID#2481]
+Condition : ((((isnotnull(pickup_datetime#2478) AND isnotnull(PULocationID#2480)) AND isnotnull(DOLocationID#2481)) AND (pickup_datetime#2478 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2478 < 2026-01-01 00:00:00))
+
+(99) Project
+Output [4]: [fhvhv AS service#4186, PULocationID#2480, DOLocationID#2481, date_trunc(month, cast(pickup_datetime#2478 as timestamp), Some(America/New_York)) AS month#4249]
+Input [3]: [pickup_datetime#2478, PULocationID#2480, DOLocationID#2481]
+
+(100) Scan parquet 
+Output [3]: [pickup_datetime#2551, PULocationID#2553, DOLocationID#2554]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-10.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(101) Filter
+Input [3]: [pickup_datetime#2551, PULocationID#2553, DOLocationID#2554]
+Condition : ((((isnotnull(pickup_datetime#2551) AND isnotnull(PULocationID#2553)) AND isnotnull(DOLocationID#2554)) AND (pickup_datetime#2551 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2551 < 2026-01-01 00:00:00))
+
+(102) Project
+Output [4]: [fhvhv AS service#4188, PULocationID#2553, DOLocationID#2554, date_trunc(month, cast(pickup_datetime#2551 as timestamp), Some(America/New_York)) AS month#4250]
+Input [3]: [pickup_datetime#2551, PULocationID#2553, DOLocationID#2554]
+
+(103) Scan parquet 
+Output [3]: [pickup_datetime#2624, PULocationID#2626, DOLocationID#2627]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-11.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(104) Filter
+Input [3]: [pickup_datetime#2624, PULocationID#2626, DOLocationID#2627]
+Condition : ((((isnotnull(pickup_datetime#2624) AND isnotnull(PULocationID#2626)) AND isnotnull(DOLocationID#2627)) AND (pickup_datetime#2624 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2624 < 2026-01-01 00:00:00))
+
+(105) Project
+Output [4]: [fhvhv AS service#4190, PULocationID#2626, DOLocationID#2627, date_trunc(month, cast(pickup_datetime#2624 as timestamp), Some(America/New_York)) AS month#4251]
+Input [3]: [pickup_datetime#2624, PULocationID#2626, DOLocationID#2627]
+
+(106) Scan parquet 
+Output [3]: [pickup_datetime#2697, PULocationID#2699, DOLocationID#2700]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2024-12.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(107) Filter
+Input [3]: [pickup_datetime#2697, PULocationID#2699, DOLocationID#2700]
+Condition : ((((isnotnull(pickup_datetime#2697) AND isnotnull(PULocationID#2699)) AND isnotnull(DOLocationID#2700)) AND (pickup_datetime#2697 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2697 < 2026-01-01 00:00:00))
+
+(108) Project
+Output [4]: [fhvhv AS service#4192, PULocationID#2699, DOLocationID#2700, date_trunc(month, cast(pickup_datetime#2697 as timestamp), Some(America/New_York)) AS month#4252]
+Input [3]: [pickup_datetime#2697, PULocationID#2699, DOLocationID#2700]
+
+(109) Scan parquet 
+Output [3]: [pickup_datetime#2770, PULocationID#2772, DOLocationID#2773]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-01.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(110) Filter
+Input [3]: [pickup_datetime#2770, PULocationID#2772, DOLocationID#2773]
+Condition : ((((isnotnull(pickup_datetime#2770) AND isnotnull(PULocationID#2772)) AND isnotnull(DOLocationID#2773)) AND (pickup_datetime#2770 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2770 < 2026-01-01 00:00:00))
+
+(111) Project
+Output [4]: [fhvhv AS service#4194, PULocationID#2772, DOLocationID#2773, date_trunc(month, cast(pickup_datetime#2770 as timestamp), Some(America/New_York)) AS month#4253]
+Input [3]: [pickup_datetime#2770, PULocationID#2772, DOLocationID#2773]
+
+(112) Scan parquet 
+Output [3]: [pickup_datetime#2845, PULocationID#2847, DOLocationID#2848]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-02.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(113) Filter
+Input [3]: [pickup_datetime#2845, PULocationID#2847, DOLocationID#2848]
+Condition : ((((isnotnull(pickup_datetime#2845) AND isnotnull(PULocationID#2847)) AND isnotnull(DOLocationID#2848)) AND (pickup_datetime#2845 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2845 < 2026-01-01 00:00:00))
+
+(114) Project
+Output [4]: [fhvhv AS service#4196, PULocationID#2847, DOLocationID#2848, date_trunc(month, cast(pickup_datetime#2845 as timestamp), Some(America/New_York)) AS month#4254]
+Input [3]: [pickup_datetime#2845, PULocationID#2847, DOLocationID#2848]
+
+(115) Scan parquet 
+Output [3]: [pickup_datetime#2920, PULocationID#2922, DOLocationID#2923]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-03.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(116) Filter
+Input [3]: [pickup_datetime#2920, PULocationID#2922, DOLocationID#2923]
+Condition : ((((isnotnull(pickup_datetime#2920) AND isnotnull(PULocationID#2922)) AND isnotnull(DOLocationID#2923)) AND (pickup_datetime#2920 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2920 < 2026-01-01 00:00:00))
+
+(117) Project
+Output [4]: [fhvhv AS service#4198, PULocationID#2922, DOLocationID#2923, date_trunc(month, cast(pickup_datetime#2920 as timestamp), Some(America/New_York)) AS month#4255]
+Input [3]: [pickup_datetime#2920, PULocationID#2922, DOLocationID#2923]
+
+(118) Scan parquet 
+Output [3]: [pickup_datetime#2995, PULocationID#2997, DOLocationID#2998]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-04.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(119) Filter
+Input [3]: [pickup_datetime#2995, PULocationID#2997, DOLocationID#2998]
+Condition : ((((isnotnull(pickup_datetime#2995) AND isnotnull(PULocationID#2997)) AND isnotnull(DOLocationID#2998)) AND (pickup_datetime#2995 >= 2024-01-01 00:00:00)) AND (pickup_datetime#2995 < 2026-01-01 00:00:00))
+
+(120) Project
+Output [4]: [fhvhv AS service#4200, PULocationID#2997, DOLocationID#2998, date_trunc(month, cast(pickup_datetime#2995 as timestamp), Some(America/New_York)) AS month#4256]
+Input [3]: [pickup_datetime#2995, PULocationID#2997, DOLocationID#2998]
+
+(121) Scan parquet 
+Output [3]: [pickup_datetime#3070, PULocationID#3072, DOLocationID#3073]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-05.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(122) Filter
+Input [3]: [pickup_datetime#3070, PULocationID#3072, DOLocationID#3073]
+Condition : ((((isnotnull(pickup_datetime#3070) AND isnotnull(PULocationID#3072)) AND isnotnull(DOLocationID#3073)) AND (pickup_datetime#3070 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3070 < 2026-01-01 00:00:00))
+
+(123) Project
+Output [4]: [fhvhv AS service#4202, PULocationID#3072, DOLocationID#3073, date_trunc(month, cast(pickup_datetime#3070 as timestamp), Some(America/New_York)) AS month#4257]
+Input [3]: [pickup_datetime#3070, PULocationID#3072, DOLocationID#3073]
+
+(124) Scan parquet 
+Output [3]: [pickup_datetime#3145, PULocationID#3147, DOLocationID#3148]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-06.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(125) Filter
+Input [3]: [pickup_datetime#3145, PULocationID#3147, DOLocationID#3148]
+Condition : ((((isnotnull(pickup_datetime#3145) AND isnotnull(PULocationID#3147)) AND isnotnull(DOLocationID#3148)) AND (pickup_datetime#3145 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3145 < 2026-01-01 00:00:00))
+
+(126) Project
+Output [4]: [fhvhv AS service#4204, PULocationID#3147, DOLocationID#3148, date_trunc(month, cast(pickup_datetime#3145 as timestamp), Some(America/New_York)) AS month#4258]
+Input [3]: [pickup_datetime#3145, PULocationID#3147, DOLocationID#3148]
+
+(127) Scan parquet 
+Output [3]: [pickup_datetime#3220, PULocationID#3222, DOLocationID#3223]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-07.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(128) Filter
+Input [3]: [pickup_datetime#3220, PULocationID#3222, DOLocationID#3223]
+Condition : ((((isnotnull(pickup_datetime#3220) AND isnotnull(PULocationID#3222)) AND isnotnull(DOLocationID#3223)) AND (pickup_datetime#3220 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3220 < 2026-01-01 00:00:00))
+
+(129) Project
+Output [4]: [fhvhv AS service#4206, PULocationID#3222, DOLocationID#3223, date_trunc(month, cast(pickup_datetime#3220 as timestamp), Some(America/New_York)) AS month#4259]
+Input [3]: [pickup_datetime#3220, PULocationID#3222, DOLocationID#3223]
+
+(130) Scan parquet 
+Output [3]: [pickup_datetime#3295, PULocationID#3297, DOLocationID#3298]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-08.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(131) Filter
+Input [3]: [pickup_datetime#3295, PULocationID#3297, DOLocationID#3298]
+Condition : ((((isnotnull(pickup_datetime#3295) AND isnotnull(PULocationID#3297)) AND isnotnull(DOLocationID#3298)) AND (pickup_datetime#3295 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3295 < 2026-01-01 00:00:00))
+
+(132) Project
+Output [4]: [fhvhv AS service#4208, PULocationID#3297, DOLocationID#3298, date_trunc(month, cast(pickup_datetime#3295 as timestamp), Some(America/New_York)) AS month#4260]
+Input [3]: [pickup_datetime#3295, PULocationID#3297, DOLocationID#3298]
+
+(133) Scan parquet 
+Output [3]: [pickup_datetime#3370, PULocationID#3372, DOLocationID#3373]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-09.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(134) Filter
+Input [3]: [pickup_datetime#3370, PULocationID#3372, DOLocationID#3373]
+Condition : ((((isnotnull(pickup_datetime#3370) AND isnotnull(PULocationID#3372)) AND isnotnull(DOLocationID#3373)) AND (pickup_datetime#3370 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3370 < 2026-01-01 00:00:00))
+
+(135) Project
+Output [4]: [fhvhv AS service#4210, PULocationID#3372, DOLocationID#3373, date_trunc(month, cast(pickup_datetime#3370 as timestamp), Some(America/New_York)) AS month#4261]
+Input [3]: [pickup_datetime#3370, PULocationID#3372, DOLocationID#3373]
+
+(136) Scan parquet 
+Output [3]: [pickup_datetime#3445, PULocationID#3447, DOLocationID#3448]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-10.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(137) Filter
+Input [3]: [pickup_datetime#3445, PULocationID#3447, DOLocationID#3448]
+Condition : ((((isnotnull(pickup_datetime#3445) AND isnotnull(PULocationID#3447)) AND isnotnull(DOLocationID#3448)) AND (pickup_datetime#3445 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3445 < 2026-01-01 00:00:00))
+
+(138) Project
+Output [4]: [fhvhv AS service#4212, PULocationID#3447, DOLocationID#3448, date_trunc(month, cast(pickup_datetime#3445 as timestamp), Some(America/New_York)) AS month#4262]
+Input [3]: [pickup_datetime#3445, PULocationID#3447, DOLocationID#3448]
+
+(139) Scan parquet 
+Output [3]: [pickup_datetime#3520, PULocationID#3522, DOLocationID#3523]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-11.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(140) Filter
+Input [3]: [pickup_datetime#3520, PULocationID#3522, DOLocationID#3523]
+Condition : ((((isnotnull(pickup_datetime#3520) AND isnotnull(PULocationID#3522)) AND isnotnull(DOLocationID#3523)) AND (pickup_datetime#3520 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3520 < 2026-01-01 00:00:00))
+
+(141) Project
+Output [4]: [fhvhv AS service#4214, PULocationID#3522, DOLocationID#3523, date_trunc(month, cast(pickup_datetime#3520 as timestamp), Some(America/New_York)) AS month#4263]
+Input [3]: [pickup_datetime#3520, PULocationID#3522, DOLocationID#3523]
+
+(142) Scan parquet 
+Output [3]: [pickup_datetime#3595, PULocationID#3597, DOLocationID#3598]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/raw/fhvhv/fhvhv_tripdata_2025-12.parquet]
+PushedFilters: [IsNotNull(pickup_datetime), IsNotNull(PULocationID), IsNotNull(DOLocationID), GreaterThanOrEqual(pickup_datetime,2024-01-01T00:00), LessThan(pickup_datetime,2026-01-01T00:00)]
+ReadSchema: struct<pickup_datetime:timestamp_ntz,PULocationID:int,DOLocationID:int>
+
+(143) Filter
+Input [3]: [pickup_datetime#3595, PULocationID#3597, DOLocationID#3598]
+Condition : ((((isnotnull(pickup_datetime#3595) AND isnotnull(PULocationID#3597)) AND isnotnull(DOLocationID#3598)) AND (pickup_datetime#3595 >= 2024-01-01 00:00:00)) AND (pickup_datetime#3595 < 2026-01-01 00:00:00))
+
+(144) Project
+Output [4]: [fhvhv AS service#4216, PULocationID#3597, DOLocationID#3598, date_trunc(month, cast(pickup_datetime#3595 as timestamp), Some(America/New_York)) AS month#4264]
+Input [3]: [pickup_datetime#3595, PULocationID#3597, DOLocationID#3598]
+
+(145) Union
+
+(146) HashAggregate
+Input [4]: [service#1883, PULocationID#43, DOLocationID#44, month#3951]
+Keys [4]: [service#1883, month#3951, PULocationID#43, DOLocationID#44]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#4265L]
+Results [5]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, count#4266L]
+
+(147) Exchange
+Input [5]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, count#4266L]
+Arguments: hashpartitioning(service#1883, month#3951, PULocationID#43, DOLocationID#44, 200), ENSURE_REQUIREMENTS, [plan_id=461]
+
+(148) HashAggregate
+Input [5]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, count#4266L]
+Keys [4]: [service#1883, month#3951, PULocationID#43, DOLocationID#44]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#3962L]
+Results [5]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, count(1)#3962L AS trips#3963L]
+
+(149) Exchange
+Input [5]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L]
+Arguments: hashpartitioning(service#1883, PULocationID#43, DOLocationID#44, 200), ENSURE_REQUIREMENTS, [plan_id=464]
+
+(150) Sort
+Input [5]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L]
+Arguments: [service#1883 ASC NULLS FIRST, PULocationID#43 ASC NULLS FIRST, DOLocationID#44 ASC NULLS FIRST, month#3951 ASC NULLS FIRST], false, 0
+
+(151) Window
+Input [5]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L]
+Arguments: [lag(trips#3963L, -1, null) windowspecdefinition(service#1883, PULocationID#43, DOLocationID#44, month#3951 ASC NULLS FIRST, specifiedwindowframe(RowFrame, -1, -1)) AS previous_month_trips#3969L], [service#1883, PULocationID#43, DOLocationID#44], [month#3951 ASC NULLS FIRST]
+
+(152) Project
+Output [7]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, (trips#3963L - previous_month_trips#3969L) AS trip_change#3976L]
+Input [6]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L]
+
+(153) Project
+Output [10]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, CASE WHEN (previous_month_trips#3969L > 0) THEN ((cast(trip_change#3976L as double) / cast(previous_month_trips#3969L as double)) * 100.0) END AS trip_pct_change#3984, SIGNUM(cast(trip_change#3976L as double)) AS direction#3993, abs(trip_change#3976L) AS _w0#4005L]
+Input [7]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L]
+
+(154) Exchange
+Input [10]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, direction#3993, _w0#4005L]
+Arguments: hashpartitioning(service#1883, month#3951, knownfloatingpointnormalized(normalizenanandzero(direction#3993)), 200), ENSURE_REQUIREMENTS, [plan_id=470]
+
+(155) Sort
+Input [10]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, direction#3993, _w0#4005L]
+Arguments: [service#1883 ASC NULLS FIRST, month#3951 ASC NULLS FIRST, knownfloatingpointnormalized(normalizenanandzero(direction#3993)) ASC NULLS FIRST, _w0#4005L DESC NULLS LAST, PULocationID#43 ASC NULLS FIRST, DOLocationID#44 ASC NULLS FIRST], false, 0
+
+(156) Window
+Input [10]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, direction#3993, _w0#4005L]
+Arguments: [row_number() windowspecdefinition(service#1883, month#3951, direction#3993, _w0#4005L DESC NULLS LAST, PULocationID#43 ASC NULLS FIRST, DOLocationID#44 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS change_rank#4004], [service#1883, month#3951, knownfloatingpointnormalized(normalizenanandzero(direction#3993))], [_w0#4005L DESC NULLS LAST, PULocationID#43 ASC NULLS FIRST, DOLocationID#44 ASC NULLS FIRST]
+
+(157) Project
+Output [10]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, CASE WHEN (direction#3993 > 0.0) THEN change_rank#4004 END AS gain_rank#4016, CASE WHEN (direction#3993 < 0.0) THEN change_rank#4004 END AS loss_rank#4028]
+Input [11]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, direction#3993, _w0#4005L, change_rank#4004]
+
+(158) Scan parquet 
+Output [3]: [date#4051, prcp_mm#4052, snow_depth_cm#4053]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/weather/central_park_daily.parquet]
+PushedFilters: [IsNotNull(date), GreaterThanOrEqual(date,2024-01-01), LessThan(date,2026-01-01)]
+ReadSchema: struct<date:date,prcp_mm:double,snow_depth_cm:int>
+
+(159) Filter
+Input [3]: [date#4051, prcp_mm#4052, snow_depth_cm#4053]
+Condition : (((isnotnull(date#4051) AND (date#4051 >= 2024-01-01)) AND (date#4051 < 2026-01-01)) AND isnotnull(date_trunc(month, cast(date#4051 as timestamp), Some(America/New_York))))
+
+(160) Project
+Output [3]: [prcp_mm#4052, cast(snow_depth_cm#4053 as double) AS snow_depth_cm#4059, date_trunc(month, cast(date#4051 as timestamp), Some(America/New_York)) AS month#4064]
+Input [3]: [date#4051, prcp_mm#4052, snow_depth_cm#4053]
+
+(161) HashAggregate
+Input [3]: [prcp_mm#4052, snow_depth_cm#4059, month#4064]
+Keys [1]: [month#4064]
+Functions [2]: [partial_sum(prcp_mm#4052), partial_max(snow_depth_cm#4059)]
+Aggregate Attributes [2]: [sum#4267, max#4268]
+Results [3]: [month#4064, sum#4269, max#4270]
+
+(162) Exchange
+Input [3]: [month#4064, sum#4269, max#4270]
+Arguments: hashpartitioning(month#4064, 200), ENSURE_REQUIREMENTS, [plan_id=474]
+
+(163) HashAggregate
+Input [3]: [month#4064, sum#4269, max#4270]
+Keys [1]: [month#4064]
+Functions [2]: [sum(prcp_mm#4052), max(snow_depth_cm#4059)]
+Aggregate Attributes [2]: [sum(prcp_mm#4052)#4073, max(snow_depth_cm#4059)#4075]
+Results [3]: [month#4064, sum(prcp_mm#4052)#4073 AS monthly_precip_mm#4074, max(snow_depth_cm#4059)#4075 AS monthly_max_snow_depth_cm#4076]
+
+(164) Scan parquet 
+Output [3]: [date#4086, prcp_mm#4087, snow_depth_cm#4088]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/Aiden/Desktop/nyc-taxi-spark/data/weather/central_park_daily.parquet]
+PushedFilters: [IsNotNull(date), GreaterThanOrEqual(date,2024-01-01), LessThan(date,2026-01-01)]
+ReadSchema: struct<date:date,prcp_mm:double,snow_depth_cm:int>
+
+(165) Filter
+Input [3]: [date#4086, prcp_mm#4087, snow_depth_cm#4088]
+Condition : (((isnotnull(date#4086) AND (date#4086 >= 2024-01-01)) AND (date#4086 < 2026-01-01)) AND isnotnull(cast(add_months(cast(date_trunc(month, cast(date#4086 as timestamp), Some(America/New_York)) as date), 1) as timestamp)))
+
+(166) Project
+Output [3]: [prcp_mm#4087, cast(snow_depth_cm#4088 as double) AS snow_depth_cm#4059, date_trunc(month, cast(date#4086 as timestamp), Some(America/New_York)) AS month#4064]
+Input [3]: [date#4086, prcp_mm#4087, snow_depth_cm#4088]
+
+(167) HashAggregate
+Input [3]: [prcp_mm#4087, snow_depth_cm#4059, month#4064]
+Keys [1]: [month#4064]
+Functions [2]: [partial_sum(prcp_mm#4087), partial_max(snow_depth_cm#4059)]
+Aggregate Attributes [2]: [sum#4271, max#4268]
+Results [3]: [month#4064, sum#4272, max#4270]
+
+(168) Exchange
+Input [3]: [month#4064, sum#4272, max#4270]
+Arguments: hashpartitioning(month#4064, 200), ENSURE_REQUIREMENTS, [plan_id=476]
+
+(169) HashAggregate
+Input [3]: [month#4064, sum#4272, max#4270]
+Keys [1]: [month#4064]
+Functions [2]: [sum(prcp_mm#4087), max(snow_depth_cm#4059)]
+Aggregate Attributes [2]: [sum(prcp_mm#4087)#4073, max(snow_depth_cm#4059)#4075]
+Results [3]: [cast(add_months(cast(month#4064 as date), 1) as timestamp) AS month#4080, sum(prcp_mm#4087)#4073 AS previous_monthly_precip_mm#4081, max(snow_depth_cm#4059)#4075 AS previous_monthly_max_snow_depth_cm#4082]
+
+(170) BroadcastExchange
+Input [3]: [month#4080, previous_monthly_precip_mm#4081, previous_monthly_max_snow_depth_cm#4082]
+Arguments: HashedRelationBroadcastMode(List(input[0, timestamp, true]),false), [plan_id=479]
+
+(171) BroadcastHashJoin
+Left keys [1]: [month#4064]
+Right keys [1]: [month#4080]
+Join type: LeftOuter
+Join condition: None
+
+(172) Project
+Output [7]: [month#4064, monthly_precip_mm#4074, monthly_max_snow_depth_cm#4076, previous_monthly_precip_mm#4081, previous_monthly_max_snow_depth_cm#4082, (monthly_precip_mm#4074 - previous_monthly_precip_mm#4081) AS precip_change_mm#4095, (monthly_max_snow_depth_cm#4076 - previous_monthly_max_snow_depth_cm#4082) AS snow_depth_change_cm#4102]
+Input [6]: [month#4064, monthly_precip_mm#4074, monthly_max_snow_depth_cm#4076, month#4080, previous_monthly_precip_mm#4081, previous_monthly_max_snow_depth_cm#4082]
+
+(173) BroadcastExchange
+Input [7]: [month#4064, monthly_precip_mm#4074, monthly_max_snow_depth_cm#4076, previous_monthly_precip_mm#4081, previous_monthly_max_snow_depth_cm#4082, precip_change_mm#4095, snow_depth_change_cm#4102]
+Arguments: HashedRelationBroadcastMode(List(input[0, timestamp, true]),false), [plan_id=483]
+
+(174) BroadcastHashJoin
+Left keys [1]: [month#3951]
+Right keys [1]: [month#4064]
+Join type: LeftOuter
+Join condition: None
+
+(175) Project
+Output [16]: [month#3951, service#1883, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, gain_rank#4016, loss_rank#4028, monthly_precip_mm#4074, monthly_max_snow_depth_cm#4076, previous_monthly_precip_mm#4081, previous_monthly_max_snow_depth_cm#4082, precip_change_mm#4095, snow_depth_change_cm#4102]
+Input [17]: [service#1883, month#3951, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, gain_rank#4016, loss_rank#4028, month#4064, monthly_precip_mm#4074, monthly_max_snow_depth_cm#4076, previous_monthly_precip_mm#4081, previous_monthly_max_snow_depth_cm#4082, precip_change_mm#4095, snow_depth_change_cm#4102]
+
+(176) AdaptiveSparkPlan
+Output [16]: [month#3951, service#1883, PULocationID#43, DOLocationID#44, trips#3963L, previous_month_trips#3969L, trip_change#3976L, trip_pct_change#3984, gain_rank#4016, loss_rank#4028, monthly_precip_mm#4074, monthly_max_snow_depth_cm#4076, previous_monthly_precip_mm#4081, previous_monthly_max_snow_depth_cm#4082, precip_change_mm#4095, snow_depth_change_cm#4102]
+Arguments: isFinalPlan=false
+
+
